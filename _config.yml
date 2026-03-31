@@ -26,6 +26,7 @@ links:
     title: Français
     url: french
     internal: true
+    inactive: true
   - icon: github
     title: GitHub
     url: https://github.com/myst729
