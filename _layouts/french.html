@@ -1,0 +1,22 @@
+---
+layout: default
+---
+
+<div class="page">
+  <h1 class="page-title">{{ page.title }}</h1>
+  <hr>
+  <div class="body">
+    {{ content }}
+    {% assign posts = site.pages | where_exp: 'item', 'item.url contains page.path and item.layout == page.type and item.hide != true' | sort: 'order' %}
+    <ul class="loop-list">
+      {% for post in posts %}
+      <li>
+        <h3>
+          <a href="{{ post.url | relative_url }}">{{ post.order }}. {{ post.title }}</a>
+        </h3>
+      </li>
+      {% endfor %}
+    </ul>
+    <hr>
+  </div>
+</div>

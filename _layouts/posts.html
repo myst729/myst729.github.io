@@ -1,0 +1,30 @@
+---
+layout: default
+---
+
+<div class="page">
+  <h1 class="page-title">{{ page.title }}</h1>
+  <hr>
+  <div class="body">
+    {{ content }}
+    {% assign years = site.pages | where_exp: 'item', 'item.url contains page.path and item.layout == page.type and item.hide != true' | group_by_exp: 'item', 'item.date | date: "%Y"' | sort: 'name' | reverse %}
+    {% for year in years %}
+    {% if year.size > 0 %}
+    <h4>{{ year.name }}</h4>
+    <ul class="loop-list">
+      {% assign posts = year.items | sort: 'date' | reverse %}
+      {% for post in posts %}
+      <li>
+        <h3>
+          <code class="post-tag post-tag-{{ post.tag[1] }}">{{ post.tag[0] }}</code>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <span class="post-date">({{ post.date }})</span>
+        </h3>
+      </li>
+      {% endfor %}
+    </ul>
+    <hr>
+    {% endif %}
+    {% endfor %}
+  </div>
+</div>

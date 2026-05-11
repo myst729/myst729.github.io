@@ -18,21 +18,21 @@ links:
     title: Posts
     url: posts
     internal: true
+  - icon: france
+    title: Français
+    url: francais
+    internal: true
   - icon: flower
     title: Myself
     url: myself
     internal: true
-  - icon: france
-    title: Français
-    url: french
-    internal: true
-    inactive: true
   - icon: github
     title: GitHub
     url: https://github.com/myst729
   - icon: stackoverflow
     title: Stack Overflow
     url: https://stackoverflow.com/users/1032492
+    inactive: true
   - icon: twitter
     title: Twitter
     url: https://twitter.com/myst729

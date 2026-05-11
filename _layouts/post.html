@@ -5,9 +5,13 @@ layout: default
 <div class="post">
   <h1 class="post-title">{{ page.title }}</h1>
   {% assign url_paths = page.url | split: '/' %}
-  <a href="{{ url_paths[1] | relative_url }}">/{{ url_paths[1] }}/</a>
+  <a href="{{ url_paths[1] | relative_url }}">/{{ page.pathname | default: url_paths[1] }}/</a>
+  {% if page.tag %}
   <code class="post-tag post-tag-{{ page.tag[1] }}">{{ page.tag[0] }}</code>
+  {% endif %}
+  {% if page.date %}
   <span class="post-date">{{ page.date }}</span>
+  {% endif %}
   <hr>
   <div class="body">
     {{ content }}
