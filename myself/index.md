@@ -21,7 +21,7 @@ title: /myself/
 - 电影：看过基斯洛夫斯基全部作品，没听说过的话推荐先看**维罗尼卡的双重生命**（[La Double Vie de Véronique](https://fr.wikipedia.org/wiki/La_Double_Vie_de_V%C3%A9ronique)）。
 - 游戏：4 岁开始站椅子上玩街机，早年玩过 Atari 2600（还——有——谁——？）。精通 Diablo II、Planescape: Torment、ICO 等老游戏。
 - 手工：电子 DIY 业余选手，Arduino 小区级专家。日常使用完全由自己制作（电路设计、制图、焊接、固件代码编写、烧录）的蓝牙键盘。
-- 学习：做数学题、写代码、读书、看纪录片，等。目前在自学法语和基础乐理。
+- 学习：做数学题、写代码、读书、看纪录片，等。目前在学法语和钢琴，重学吉他。
 
 ### 最近几段工作
 

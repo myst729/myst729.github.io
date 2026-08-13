@@ -760,29 +760,35 @@ tbody tr:nth-child(odd) th {
   vertical-align: middle;
   white-space: nowrap;
 
+  // technology and engineering
   &-red {
     background-color: #fef0f0;
     border: 1px solid #fde2e2;
     color: #f56c6c;
   }
 
+  // science and maths
   &-yellow {
     background-color: #fdf6ec;
     border: 1px solid #faecd8;
     color: #e6a23c;
   }
 
+  // entertainment and interests
   &-green {
     background-color: #f0f9eb;
     border: 1px solid #e1f3d8;
     color: #67c23a;
   }
 
+  // life and family
   &-blue {
     background-color: #ecf5ff;
     border: 1px solid #d9ecff;
     color: #409eff;
   }
+
+  // other
   &-gray {
     background-color: #f4f4f5;
     border: 1px solid #e9e9eb;

@@ -22,6 +22,7 @@ links:
     title: Français
     url: francais
     internal: true
+    inactive: true
   - icon: flower
     title: Myself
     url: myself
@@ -33,9 +34,9 @@ links:
     title: Stack Overflow
     url: https://stackoverflow.com/users/1032492
     inactive: true
-  - icon: twitter
-    title: Twitter
-    url: https://twitter.com/myst729
+  - icon: x
+    title: X
+    url: https://x.com/myst729
     inactive: true
   - icon: weibo
     title: Weibo
